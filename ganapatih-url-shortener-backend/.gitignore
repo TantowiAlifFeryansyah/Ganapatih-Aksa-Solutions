@@ -1,0 +1,66 @@
+```gitignore
+# === Go build artifacts ===
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+
+# Binaries & build dirs
+/bin/
+/build/
+/dist/
+/tmp/
+/pprof/
+*.prof
+profile.out
+cpu.prof
+mem.prof
+
+
+# Coverage & reports
+coverage*
+*.coverprofile
+/coverage/
+/reports/
+
+
+# Logs & caches
+*.log
+*.tmp
+*.cache
+
+
+# Env & secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+*.cert
+
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+
+# Editors/IDEs
+.vscode/
+*.code-workspace
+.idea/
+*.swp
+*.swo
+
+
+# Vendor (optional; uncomment if you vendor modules)
+# /vendor/
+
+
+# Database dumps/backups (keep migrations/*.sql tracked)
+*.sql.gz
+*.bak
